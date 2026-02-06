@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EquityManager | Finance Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+  <div class="background-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div id="app">
+    <header>
+      <div class="logo">
+        <span class="logo-icon">📊</span>
+        <h1>EquityManager</h1>
+      </div>
+      <p class="subtitle">Wealth distribution analysis powered by Gemini 3</p>
+    </header>
+
+    <main class="glass-container">
+      <section class="controls">
+        <button id="analyze-btn" class="primary-btn">
+          <span class="btn-text">Generate Wealth Analysis</span>
+          <span class="loader"></span>
+        </button>
+      </section>
+
+      <section id="result-area" class="result-area hidden">
+        <div class="analysis-status">
+          <div class="pulse"></div>
+          <span>Analyzing financial trends...</span>
+        </div>
+
+        <div class="chart-container hidden" id="chart-section">
+          <h3>Market Opportunity Share (%)</h3>
+          <canvas id="wealth-chart"></canvas>
+        </div>
+
+        <div id="analysis-content" class="markdown-body"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 EquityManager. All data generated via AI for informational purposes.</p>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
